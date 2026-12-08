@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Cars | SILVER ANU — Luxury Collection</title>
+  <meta name="description" content="Explore all 12 luxury vehicles at SILVER ANU in Nairobi, Nasra Garden, Kenya. Search by brand and filter by USD price.">
+  <link rel="icon" type="image/svg+xml" href="../assent/silver-anu-logo.svg">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="brand-logo" aria-label="SILVER ANU Home">
+        <span class="brand-emblem">
+          <img src="../assent/silver-anu-logo.svg" alt="SILVER ANU Silver Metallic Crest Logo">
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">SILVER ANU</span>
+          <span class="brand-sub">Luxury Motors • Nairobi</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="cars.html" class="nav-link active">Our Cars</a>
+        <a href="car-details.html" class="nav-link">Car Details</a>
+        <a href="services.html" class="nav-link">Our Services</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="tel:0795376564" class="btn btn-outline btn-sm">Call Us</a>
+        <a href="https://wa.me/254795376564?text=Hello%20SILVER%20ANU%2C%20I%20am%20browsing%20your%20luxury%20car%20collection." target="_blank" rel="noopener noreferrer" class="btn btn-silver btn-sm">WhatsApp</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../index.html">Home</a>
+          <span>/</span>
+          <span>Our Cars</span>
+        </div>
+        <h1 class="page-title">Our Luxury <span class="silver-text">Collection</span></h1>
+        <p class="page-lead">Browse all 12 curated automobiles available through SILVER ANU. Search by model or brand, filter by USD price bracket, and inquire instantly on WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Search & Filter Controls -->
+        <div class="filter-panel">
+          <div class="filter-grid">
+            <div class="filter-field">
+              <label for="search-input" class="filter-label">Search Name or Brand</label>
+              <input type="text" id="search-input" class="input-control" placeholder="e.g. Rolls-Royce, Toyota, G-Wagon, Urus...">
+            </div>
+
+            <div class="filter-field">
+              <label for="brand-filter" class="filter-label">Brand</label>
+              <select id="brand-filter" class="select-control">
+                <option value="">All Brands</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="price-filter" class="filter-label">Price Range (USD)</label>
+              <select id="price-filter" class="select-control">
+                <option value="all">All Prices</option>
+                <option value="under-75">Under $75,000</option>
+                <option value="75-120">$75,000 – $120,000</option>
+                <option value="120-200">$120,000 – $200,000</option>
+                <option value="above-200">Above $200,000</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="sort-filter" class="filter-label">Sort By</label>
+              <select id="sort-filter" class="select-control">
+                <option value="default">Featured Order</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="year-desc">Newest Model Year</option>
+              </select>
+            </div>
+
+            <button type="button" id="reset-filters" class="btn btn-outline">Reset</button>
+          </div>
+
+          <div class="filter-meta">
+            <div class="brand-pills" id="brand-pills"></div>
+            <span id="results-count">Showing 12 of 12 luxury vehicles</span>
+          </div>
+        </div>
+
+        <!-- Dynamic 12-Car Grid -->
+        <div class="cars-grid" id="catalog-cars-grid">
+          <!-- Populated by anuu.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="../index.html" class="brand-logo">
+            <span class="brand-emblem"><img src="../assent/silver-anu-logo.svg" alt="SILVER ANU Logo"></span>
+            <span class="brand-wordmark">
+              <span class="brand-name">SILVER ANU</span>
+              <span class="brand-sub">Luxury Motors • Nairobi</span>
+            </span>
+          </a>
+          <p class="footer-slogan">“Your Dream Car, Our Commitment.”</p>
+          <p class="footer-desc">Nairobi’s premier destination for flagship luxury SUVs, executive sedans, and bespoke automotive concierge services.</p>
+          <div class="social-row">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="X"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M20 4L4 20"/></svg></a>
+            <a href="https://wa.me/254795376564" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="cars.html">Our Cars</a></li>
+            <li><a href="car-details.html">Car Details</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Flagship Models</h4>
+          <ul class="footer-links">
+            <li><a href="car-details.html?id=rolls-royce-cullinan">Rolls-Royce Cullinan</a></li>
+            <li><a href="car-details.html?id=lamborghini-urus">Lamborghini Urus</a></li>
+            <li><a href="car-details.html?id=mercedes-benz-g-wagon">Mercedes-Benz G-Wagon</a></li>
+            <li><a href="car-details.html?id=mercedes-benz-s-class">Mercedes-Benz S-Class</a></li>
+            <li><a href="car-details.html?id=range-rover-vogue">Range Rover Vogue</a></li>
+            <li><a href="car-details.html?id=toyota-land-cruiser">Toyota Land Cruiser</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Showroom Contact</h4>
+          <div class="footer-contact-item"><span>Phone:</span><a href="tel:0795376564">0795376564</a></div>
+          <div class="footer-contact-item"><span>WhatsApp:</span><a href="https://wa.me/254795376564" target="_blank" rel="noopener noreferrer">0795376564</a></div>
+          <div class="footer-contact-item"><span>Email:</span><a href="mailto:anuu20@gmail.com">anuu20@gmail.com</a></div>
+          <div class="footer-contact-item"><span>Location:</span><span>Nairobi, Nasra Garden, Kenya.</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 SILVER ANU. All Rights Reserved.</span>
+        <span>SILVER ANU – Where Luxury Meets Excellence.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-actions">
+    <button type="button" class="float-btn float-top" id="back-to-top" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 15l-6-6-6 6"/></svg></button>
+    <a href="https://wa.me/254795376564" target="_blank" rel="noopener noreferrer" class="float-btn float-wa" aria-label="Chat on WhatsApp"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+  </div>
+  <script src="../anuu.js"></script>
+</body>
+</html>

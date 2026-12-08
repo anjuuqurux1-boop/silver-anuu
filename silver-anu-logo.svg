@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96" fill="none">
+  <defs>
+    <linearGradient id="silverMetal" x1="0" y1="0" x2="120" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="32%" stop-color="#DCE2EC"/>
+      <stop offset="65%" stop-color="#8C96A6"/>
+      <stop offset="100%" stop-color="#F2F5FA"/>
+    </linearGradient>
+    <linearGradient id="darkCrest" x1="60" y1="6" x2="60" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E232D"/>
+      <stop offset="100%" stop-color="#07080B"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Brushed Silver Shield -->
+  <path d="M60 4L108 18V47C108 71 86 85 60 92C34 85 12 71 12 47V18L60 4Z" fill="url(#darkCrest)" stroke="url(#silverMetal)" stroke-width="3.2"/>
+  <path d="M60 10L101 22V46.5C101 66.5 82.5 78.8 60 85.2C37.5 78.8 19 66.5 19 46.5V22L60 10Z" stroke="url(#silverMetal)" stroke-opacity="0.35" stroke-width="1"/>
+  <!-- Sculpted Silver Wings -->
+  <path d="M23 42L40 36L46 40L25 46Z" fill="url(#silverMetal)" fill-opacity="0.85"/>
+  <path d="M97 42L80 36L74 40L95 46Z" fill="url(#silverMetal)" fill-opacity="0.85"/>
+  <!-- Luxury Car Silhouette -->
+  <path d="M27 52C28.5 47.5 34.5 45.5 41 44.5L49 36.5C52 34 56 33 62 33C69.5 33 74.5 35 79.5 39L86.5 44C91.5 44.8 94.5 47.2 95 51.5L95 55.5H88.5C87.6 52.3 84.7 50 81.2 50C77.7 50 74.8 52.3 73.9 55.5H46.1C45.2 52.3 42.3 50 38.8 50C35.3 50 32.4 52.3 31.5 55.5H26.5L27 52Z" fill="url(#silverMetal)"/>
+  <!-- Cabin Window Cutout -->
+  <path d="M51 37.5L44.5 44H77.5L72.5 38.8C69.5 36.5 65.5 35.8 60.5 35.8C56.2 35.8 53.2 36.4 51 37.5Z" fill="#0B0D12"/>
+  <!-- Wheels -->
+  <circle cx="38.8" cy="56.5" r="5.5" fill="#0B0D12" stroke="url(#silverMetal)" stroke-width="2.2"/>
+  <circle cx="81.2" cy="56.5" r="5.5" fill="#0B0D12" stroke="url(#silverMetal)" stroke-width="2.2"/>
+  <!-- Horizon Accent -->
+  <path d="M34 69H86" stroke="url(#silverMetal)" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.75"/>
+</svg>
